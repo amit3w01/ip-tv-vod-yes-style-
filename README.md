@@ -5,7 +5,7 @@
 [![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Android TV](https://img.shields.io/badge/Android%20TV-Compatible-green)](https://developer.android.com/tv)
 [![M3U8 Support](https://img.shields.io/badge/Format-M3U8-red)](https://datatracker.ietf.org/doc/html/rfc8216)
-[![Built for Israel](https://img.shields.io/badge/Region-Israel-blue)](https://www.yes.co.il/)
+[![Built for Israel](https://img.shields.io/badge/Region-Israel-blue)]()
 
 ---
 
