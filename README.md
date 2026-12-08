@@ -7,6 +7,9 @@
 [![M3U8 Support](https://img.shields.io/badge/Format-M3U8-red)](https://datatracker.ietf.org/doc/html/rfc8216)
 [![Built for Israel](https://img.shields.io/badge/Region-Israel-blue)]()
 
+> **🔒 Private Project**
+> This is a private/personal project. It was coded with the help of AI and is not affiliated with Yes Plus or any official broadcasting service.
+
 ---
 
 ## 📺 Overview
@@ -23,6 +26,7 @@ Whether you're watching Channel 12, Kan 11, sports, news, or your favorite serie
 - 📱 **Android TV Optimized** — Leanback-friendly UI for big screens
 - 🇮🇱 **Israel-First Design** — Styled after Yes Plus TV service
 - 🔍 **Channel Browser** — Browse live channels and VOD content
+- 🎞️ **VOD Search via MediaBox IL** — The VOD search uses the **MediaBox IL** app installed on your TV to find movies and shows on demand
 - 🔍 **Lightweight** — Minimal APK footprint (~11 MB)
 - 🔒 **Secure** — Built with security in mind
 
@@ -35,10 +39,11 @@ Whether you're watching Channel 12, Kan 11, sports, news, or your favorite serie
 - Android TV or Android streaming device (Android 7.0+)
 - An M3U8 playlist URL (from your IPTV provider)
 - Unknown sources enabled (for sideloading)
+- **MediaBox IL** app installed on the TV (for VOD search)
 
 ### Installation
 
-1. Download the latest `familytv-android-tv-v1-debug.apk` from the **Releases** section
+1. Download the latest `familytv-android-tv-v3-debug.apk` from the **Releases** section
 2. Transfer to your Android TV device
 3. Install the APK
 4. Launch and enter your M3U8 playlist URL
@@ -49,14 +54,15 @@ Whether you're watching Channel 12, Kan 11, sports, news, or your favorite serie
 
 1. Open the app
 2. Paste your M3U8 playlist URL
-2. Browse channels by category
-3. Start watching
+3. Browse channels by category
+4. For VOD, search via MediaBox IL on your TV
+5. Start watching
 
 ---
 
 ## 🛠️ Development
 
-This project is built for Android TV. Contributions welcome — see [CONTRIBUTING](CONTRIBUTING.md) for details.
+This is a private project built for Android TV with the help of AI.
 
 ---
 
@@ -71,4 +77,3 @@ MIT License — see [LICENSE](LICENSE) for details.
 This player does not host or provide any content. Users are responsible for providing their own legal M3U8 playlists and complying with local copyright laws.
 
 ---
-
